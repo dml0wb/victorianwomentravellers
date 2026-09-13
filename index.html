@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-<link rel="stylesheet" href="styles.css?v=d8bc25ad62">
+<link rel="stylesheet" href="styles.css?v=d7f42c7454">
 </head>
 <body>
 
@@ -67,18 +67,47 @@
   </div>
 </section>
 
+<section class="carousel-wrap" aria-label="Highlights from the collection">
+  <div class="carousel" id="carousel">
+    <figure class="slide active">
+      <img src="assets/nhm-inside-damascus-gate-2000.jpg" alt="Margaret Thomas, Inside Damascus Gate" style="object-position: center 62%">
+      <figcaption>Margaret Thomas, <em>Inside Damascus Gate</em>, c. 1895&ndash;98</figcaption>
+    </figure>
+    <figure class="slide">
+      <img src="assets/nhm-wailing-place-2000.jpg" alt="Margaret Thomas, The Wailing Place of the Jews" style="object-position: center 45%" loading="lazy">
+      <figcaption>Margaret Thomas, <em>The Wailing Place of the Jews at the Ancient Wall of the Temple</em></figcaption>
+    </figure>
+    <figure class="slide">
+      <img src="assets/nhm-market-jerusalem-2000.jpg" alt="Margaret Thomas, Market, Jerusalem" style="object-position: center 55%" loading="lazy">
+      <figcaption>Margaret Thomas, <em>Market, Jerusalem</em></figcaption>
+    </figure>
+    <figure class="slide">
+      <img src="assets/nhm-tiberias-twilight-2000.jpg" alt="Henrietta Pilkington, Tiberias, Twilight" style="object-position: center 50%" loading="lazy">
+      <figcaption>Henrietta Pilkington, <em>Tiberias, Twilight</em>, 1895</figcaption>
+    </figure>
+    <figure class="slide">
+      <img src="assets/nhm-jaffa-2000.jpg" alt="Margaret Thomas, Jaffa" style="object-position: center 58%" loading="lazy">
+      <figcaption>Margaret Thomas, <em>Jaffa</em>, about 1897</figcaption>
+    </figure>
+    <figure class="slide">
+      <img src="assets/nhm-pyramids-2000.jpg" alt="Henrietta Pilkington, The Pyramids and the Sphinx" style="object-position: center 50%" loading="lazy">
+      <figcaption>Henrietta Pilkington, <em>The Pyramids and the Sphinx</em>, 1895</figcaption>
+    </figure>
+  </div>
+</section>
+
 <section id="artists">
   <div class="split">
     <div>
       <h2>Two artists, one journey</h2>
-      <p>The museum holds them together: twenty-seven oil paintings by Thomas, and more than eighty watercolours by Pilkington, gathered from a shared lifetime of looking.</p>
-      <p>Thomas wrote about the journey. Her book, <em>Two Years in Palestine and Syria</em>, appeared in 1900 with sixteen colour plates reproduced from her own paintings &ndash; and three of the originals are in this collection. Pilkington left no book, no diary, no letters that have yet come to light. What she left instead is a portfolio of small, rapid watercolours, made on the spot at Jerusalem, Tiberias, Hebron and Baalbek. If Thomas gives the journey its words, Pilkington gives it a second pair of eyes.</p>
+      <p>The museum holds them together: twenty-seven oil paintings by Thomas, and eighty-four watercolours by Pilkington, gathered from a shared lifetime of looking.</p>
+      <p>Thomas wrote about the journey. Her book, <em>Two Years in Palestine and Syria</em>, appeared in 1900 with sixteen colour plates reproduced from her own paintings &ndash; and three of the originals are in this collection. Pilkington left no book, no diary, no letters that have come to light. What she left instead is a portfolio of small, rapid watercolours, made on the spot at Jerusalem, Tiberias, Hebron and Baalbek. If Thomas gives the journey its words, Pilkington gives it a second pair of eyes.</p>
       <div class="actions" style="margin-top: var(--sp-lg)">
         <a class="btn btn-secondary" href="artists.html">Read their lives</a>
       </div>
     </div>
     <figure class="painting">
-      <img src="assets/hero-the-artist.jpg" width="1920" height="1569" loading="lazy" alt="Margaret Thomas, The Artist - a woman at work at her easel, thought to be a self-portrait">
+      <img src="assets/hero-the-artist.jpg" width="2000" height="1633" loading="lazy" alt="Margaret Thomas, The Artist - a woman at work at her easel, thought to be a self-portrait">
       <figcaption>Margaret Thomas, <em>The Artist</em>, c. 1881&ndash;2, oil on canvas. North Hertfordshire Museum, 1930.5507. Thought to be a self-portrait.</figcaption>
     </figure>
   </div>
@@ -91,7 +120,7 @@
     <span class="q-cite">Margaret Thomas, letter to &lsquo;Rebie&rsquo;, Melbourne, 1866<br><em>Translated from the French</em></span>
   </blockquote>
   <h2>The Journey</h2>
-  <p class="measure">From Croydon and Melbourne to Rome and Pimlico, through the streets of Jerusalem and the ruins of Baalbek, and home at last to a cottage at Norton, on the edge of Letchworth &ndash; where their story and their pictures became part of Hertfordshire&rsquo;s own. Float over the map&rsquo;s stations to see the places through the two women&rsquo;s eyes &ndash; or click a date on the timeline below and the map will take you there.</p>
+  <p class="measure">From Croydon and Melbourne to Rome and Pimlico, through the streets of Jerusalem and the ruins of Baalbek, and home at last to Norton, on the edge of Letchworth &ndash; where their story and their pictures became part of Hertfordshire&rsquo;s own. Float over the map&rsquo;s stations to see the places through the two women&rsquo;s eyes &ndash; or click a date on the timeline below and the map will take you there.</p>
   <div class="map-controls">
     <button class="btn btn-secondary btn-sm" id="view-east" type="button" aria-pressed="false">Europe &amp; the East</button>
     <button class="btn btn-secondary btn-sm" id="view-levant" type="button" aria-pressed="false">Palestine &amp; Syria</button>
@@ -153,8 +182,23 @@
     </div>
     <div class="station-h" data-place="Norton">
       <p class="place">Norton, Letchworth</p>
-      <p class="date">home</p>
-      <p>The journey ends in Hertfordshire, and the pictures become the county&rsquo;s own.</p>
+      <p class="date">about 1911</p>
+      <p>The two women settle at Countryside, a new cottage in Croft Lane on the edge of the Garden City, and build a studio in the garden.</p>
+    </div>
+    <div class="station-h" data-place="Norton">
+      <p class="place">Letchworth Museum</p>
+      <p class="date">1927</p>
+      <p>Pilkington dies in April. In June Thomas gives four of her watercolours to the museum, &lsquo;in memory of the artist&rsquo;.</p>
+    </div>
+    <div class="station-h" data-place="Melbourne">
+      <p class="place">Melbourne</p>
+      <p class="date">1928</p>
+      <p>Thomas sends Pilkington&rsquo;s early oil <em>Merri Creek</em> to the Public Library of Victoria &ndash; her friend&rsquo;s work placed in two public collections on opposite sides of the world.</p>
+    </div>
+    <div class="station-h" data-place="Norton">
+      <p class="place">The bequest</p>
+      <p class="date">1929&ndash;30</p>
+      <p>Thomas dies on Christmas Eve 1929, her ashes laid beside Pilkington&rsquo;s at Norton. Her will leaves the paintings and the whole portfolio to the museum: the two artists kept together.</p>
     </div>
   </div>
   </div>
@@ -162,122 +206,159 @@
 
 <section id="paintings">
   <h2>The Paintings</h2>
-
-  <p class="measure">This gallery grows as the museum digitises more of the collection.</p>
-
+  <p class="measure">Every painting and watercolour here is reproduced from the museum&rsquo;s new photography of the collection, made for the booklet <em>Two Seasoned Travellers</em> in 2026. Titles are the museum&rsquo;s own; where a sheet carries a date in Pilkington&rsquo;s hand, it is part of the title.</p>
   <p class="measure">Before them, Frederic Leighton and Amelia Edwards had painted this same ground. Thomas and Pilkington came later, and painted it as they found it &ndash; and now and then they worked at the very same spot. Here is the Damascus Gate at Jerusalem, in Thomas&rsquo;s oil and Pilkington&rsquo;s watercolour.</p>
-
   <div class="pairing">
     <figure class="painting">
-      <img src="assets/nhm-inside-damascus-gate.jpg" width="635" height="847" loading="lazy" alt="Margaret Thomas, Inside Damascus Gate">
-      <figcaption>Margaret Thomas, <em>Inside Damascus Gate</em>, c. 1895&ndash;98, oil. North Hertfordshire Museum, 1930.5516.</figcaption>
+      <img src="assets/nhm-inside-damascus-gate-800.jpg" data-full="assets/nhm-inside-damascus-gate.jpg" width="600" height="800" loading="lazy" alt="Margaret Thomas, Inside Damascus Gate">
+      <figcaption>Margaret Thomas, <em>Inside Damascus Gate</em>, c. 1895–98, oil on canvas. North Hertfordshire Museum, 1930.5516.</figcaption>
     </figure>
     <figure class="painting">
-      <img src="assets/nhm-pilkington-damascus-gate-800.jpg" data-full="assets/nhm-pilkington-damascus-gate.jpg" width="800" height="594" loading="lazy" alt="Henrietta Pilkington, Damascus Gate, Jerusalem, 1895">
+      <img src="assets/nhm-pilkington-damascus-gate-800.jpg" data-full="assets/nhm-pilkington-damascus-gate.jpg" width="800" height="607" loading="lazy" alt="Henrietta Pilkington, Damascus Gate, Jerusalem">
       <figcaption>Henrietta Pilkington, <em>Damascus Gate, Jerusalem</em>, 1895, watercolour. North Hertfordshire Museum, 1927.4284.</figcaption>
     </figure>
   </div>
-
+  <h3 style="margin-top: var(--sp-xl)">Spain and Tangier</h3>
+  <div class="gallery">
+    <figure class="painting">
+      <img src="assets/nhm-tangier-kasbah-800.jpg" data-full="assets/nhm-tangier-kasbah.jpg" width="800" height="776" loading="lazy" alt="Henrietta Pilkington, Street in the Kasbah, Tangier">
+      <figcaption>Henrietta Pilkington, <em>Street in the Kasbah, Tangier</em>, inscribed ‘Dec 27th’, watercolour. North Hertfordshire Museum, 1930.5477.13.</figcaption>
+    </figure>
+    <figure class="painting">
+      <img src="assets/nhm-cordoba-800.jpg" data-full="assets/nhm-cordoba.jpg" width="561" height="800" loading="lazy" alt="Henrietta Pilkington, Mosque, Cordoba">
+      <figcaption>Henrietta Pilkington, <em>Mosque, Cordoba</em>, watercolour. North Hertfordshire Museum, 1930.5477.15.</figcaption>
+    </figure>
+  </div>
   <h3 style="margin-top: var(--sp-xl)">Jaffa</h3>
   <div class="gallery solo">
     <figure class="painting">
-      <img src="assets/nhm-jaffa.jpg" width="622" height="841" loading="lazy" alt="Margaret Thomas, Jaffa">
-      <figcaption>Margaret Thomas, <em>Jaffa</em>, c. 1897, oil. North Hertfordshire Museum, 1930.5520.</figcaption>
+      <img src="assets/nhm-jaffa-800.jpg" data-full="assets/nhm-jaffa.jpg" width="592" height="800" loading="lazy" alt="Margaret Thomas, Jaffa">
+      <figcaption>Margaret Thomas, <em>Jaffa</em>, about 1897, oil. North Hertfordshire Museum, 1930.5520.</figcaption>
     </figure>
   </div>
-
   <h3 style="margin-top: var(--sp-xl)">Jerusalem</h3>
   <div class="gallery">
     <figure class="painting">
-      <img src="assets/nhm-market-jerusalem.jpg" width="451" height="685" loading="lazy" alt="Margaret Thomas, Market, Jerusalem">
-      <figcaption>Margaret Thomas, <em>Market, Jerusalem</em>, undated, oil. North Hertfordshire Museum, 1930.5521.</figcaption>
+      <img src="assets/nhm-market-jerusalem-800.jpg" data-full="assets/nhm-market-jerusalem.jpg" width="527" height="800" loading="lazy" alt="Margaret Thomas, Market, Jerusalem">
+      <figcaption>Margaret Thomas, <em>Market, Jerusalem</em>, oil on canvas. North Hertfordshire Museum, 1930.5521.</figcaption>
     </figure>
     <figure class="painting">
-      <img src="assets/nhm-girl-of-jerusalem.jpg" width="432" height="685" loading="lazy" alt="Margaret Thomas, Girl of Jerusalem">
+      <img src="assets/nhm-girl-of-jerusalem-800.jpg" data-full="assets/nhm-girl-of-jerusalem.jpg" width="504" height="800" loading="lazy" alt="Margaret Thomas, Girl of Jerusalem">
       <figcaption>Margaret Thomas, <em>Girl of Jerusalem</em>, 1897, oil. North Hertfordshire Museum, 1930.5513.</figcaption>
     </figure>
     <figure class="painting">
-      <img src="assets/nhm-woman-of-siloam.jpg" width="410" height="685" loading="lazy" alt="Margaret Thomas, A Woman of Siloam, Carrying Her Baby">
+      <img src="assets/nhm-woman-of-siloam-800.jpg" data-full="assets/nhm-woman-of-siloam.jpg" width="479" height="800" loading="lazy" alt="Margaret Thomas, A Woman of Siloam, Carrying Her Baby">
       <figcaption>Margaret Thomas, <em>A Woman of Siloam, Carrying Her Baby</em>, 1897, oil. North Hertfordshire Museum, 1930.5508.</figcaption>
     </figure>
     <figure class="painting">
-      <img src="assets/nhm-mahomet-800.jpg" data-full="assets/nhm-mahomet.jpg" width="800" height="1129" loading="lazy" alt="Henrietta Pilkington, Mahomet, Jerusalem 1895">
-      <figcaption>Henrietta Pilkington, <em>Mahomet, Jerusalem 1895</em>, watercolour. North Hertfordshire Museum, 1930.5477.79.</figcaption>
+      <img src="assets/nhm-wailing-place-800.jpg" data-full="assets/nhm-wailing-place.jpg" width="800" height="486" loading="lazy" alt="Margaret Thomas, The Wailing Place of the Jews at the Ancient Wall of the Temple">
+      <figcaption>Margaret Thomas, <em>The Wailing Place of the Jews at the Ancient Wall of the Temple</em>, oil. North Hertfordshire Museum, 1930.5515.</figcaption>
     </figure>
     <figure class="painting">
-      <img src="assets/nhm-paria-dogs-800.jpg" data-full="assets/nhm-paria-dogs.jpg" width="800" height="575" loading="lazy" alt="Henrietta Pilkington, 'Paria' dogs, Jerusalem">
-      <figcaption>Henrietta Pilkington, <em>&lsquo;Paria&rsquo; dogs, Jerusalem</em>, undated, pencil. North Hertfordshire Museum, 1930.5477.71.</figcaption>
+      <img src="assets/nhm-mahomet-800.jpg" data-full="assets/nhm-mahomet.jpg" width="586" height="800" loading="lazy" alt="Henrietta Pilkington, Mahomet, Jerusalem">
+      <figcaption>Henrietta Pilkington, <em>Mahomet, Jerusalem</em>, 1895, watercolour. North Hertfordshire Museum, 1930.5477.79.</figcaption>
     </figure>
     <figure class="painting">
-      <img src="assets/nhm-davids-tomb.jpg" width="2048" height="1536" loading="lazy" alt="Henrietta Pilkington, David's Tomb, Mount Zion">
-      <figcaption>Henrietta Pilkington, <em>David&rsquo;s Tomb, Mount Zion</em>, 1895, watercolour. North Hertfordshire Museum, 1927.4283.</figcaption>
+      <img src="assets/nhm-street-jerusalem-800.jpg" data-full="assets/nhm-street-jerusalem.jpg" width="590" height="800" loading="lazy" alt="Henrietta Pilkington, Street in Jerusalem">
+      <figcaption>Henrietta Pilkington, <em>Street in Jerusalem</em>, watercolour. North Hertfordshire Museum, 1930.5477.78.</figcaption>
     </figure>
     <figure class="painting">
-      <img src="assets/nhm-mount-of-olives.jpg" width="2048" height="1536" loading="lazy" alt="Henrietta Pilkington, Mount of Olives, Jerusalem">
+      <img src="assets/nhm-mount-of-olives-800.jpg" data-full="assets/nhm-mount-of-olives.jpg" width="800" height="579" loading="lazy" alt="Henrietta Pilkington, Mount of Olives, Jerusalem">
       <figcaption>Henrietta Pilkington, <em>Mount of Olives, Jerusalem</em>, 1895, watercolour. North Hertfordshire Museum, 1930.5477.72.</figcaption>
     </figure>
     <figure class="painting">
-      <img src="assets/nhm-mount-scopus.jpg" width="2048" height="1536" loading="lazy" alt="Henrietta Pilkington, Jerusalem from Mount Scopus">
+      <img src="assets/nhm-mount-scopus-800.jpg" data-full="assets/nhm-mount-scopus.jpg" width="800" height="485" loading="lazy" alt="Henrietta Pilkington, Jerusalem from Mount Scopus">
       <figcaption>Henrietta Pilkington, <em>Jerusalem from Mount Scopus</em>, watercolour. North Hertfordshire Museum, 1930.5477.76.</figcaption>
     </figure>
     <figure class="painting">
-      <img src="assets/nhm-street-jerusalem.jpg" width="1536" height="2048" loading="lazy" alt="Henrietta Pilkington, Street in Jerusalem">
-      <figcaption>Henrietta Pilkington, <em>Street in Jerusalem</em>, watercolour. North Hertfordshire Museum, 1930.5477.78.</figcaption>
+      <img src="assets/nhm-davids-tomb-800.jpg" data-full="assets/nhm-davids-tomb.jpg" width="800" height="573" loading="lazy" alt="Henrietta Pilkington, David’s Tomb, Mount Zion">
+      <figcaption>Henrietta Pilkington, <em>David’s Tomb, Mount Zion</em>, 1895, watercolour. North Hertfordshire Museum, 1927.4283.</figcaption>
+    </figure>
+    <figure class="painting">
+      <img src="assets/nhm-paria-dogs-800.jpg" data-full="assets/nhm-paria-dogs.jpg" width="800" height="567" loading="lazy" alt="Henrietta Pilkington, ‘Paria’ dogs, Jerusalem">
+      <figcaption>Henrietta Pilkington, <em>‘Paria’ dogs, Jerusalem</em>, pencil. North Hertfordshire Museum, 1930.5477.71.</figcaption>
+    </figure>
+    <figure class="painting">
+      <img src="assets/nhm-jewish-graves-800.jpg" data-full="assets/nhm-jewish-graves.jpg" width="800" height="554" loading="lazy" alt="Henrietta Pilkington, Jewish Graves, Jerusalem">
+      <figcaption>Henrietta Pilkington, <em>Jewish Graves, Jerusalem</em>, watercolour. North Hertfordshire Museum, 1930.5477.74.</figcaption>
     </figure>
   </div>
-
-  <h3 style="margin-top: var(--sp-xl)">Tiberias</h3>
+  <h3 style="margin-top: var(--sp-xl)">Hebron and Tiberias</h3>
   <div class="gallery">
     <figure class="painting">
-      <img src="assets/nhm-tiberias-daylight-800.jpg" data-full="assets/nhm-tiberias-daylight.jpg" width="800" height="459" loading="lazy" alt="Henrietta Pilkington, Tiberias 1895, Daylight">
-      <figcaption>Henrietta Pilkington, <em>Tiberias 1895, Daylight</em>, watercolour. North Hertfordshire Museum, 1930.5477.75.</figcaption>
+      <img src="assets/nhm-hebron-800.jpg" data-full="assets/nhm-hebron.jpg" width="800" height="454" loading="lazy" alt="Henrietta Pilkington, Hebron">
+      <figcaption>Henrietta Pilkington, <em>Hebron</em>, 1895, watercolour. North Hertfordshire Museum, 1930.5477.67.</figcaption>
     </figure>
     <figure class="painting">
-      <img src="assets/nhm-tiberias-twilight-800.jpg" data-full="assets/nhm-tiberias-twilight.jpg" width="800" height="511" loading="lazy" alt="Henrietta Pilkington, Tiberias 1895, Twilight">
-      <figcaption>Henrietta Pilkington, <em>Tiberias 1895, Twilight</em>, watercolour. North Hertfordshire Museum, 1930.5477.80.</figcaption>
+      <img src="assets/nhm-tiberias-daylight-800.jpg" data-full="assets/nhm-tiberias-daylight.jpg" width="800" height="456" loading="lazy" alt="Henrietta Pilkington, Tiberias, Daylight">
+      <figcaption>Henrietta Pilkington, <em>Tiberias, Daylight</em>, 1895, watercolour. North Hertfordshire Museum, 1930.5477.75.</figcaption>
+    </figure>
+    <figure class="painting">
+      <img src="assets/nhm-tiberias-twilight-800.jpg" data-full="assets/nhm-tiberias-twilight.jpg" width="800" height="518" loading="lazy" alt="Henrietta Pilkington, Tiberias, Twilight">
+      <figcaption>Henrietta Pilkington, <em>Tiberias, Twilight</em>, 1895, watercolour. North Hertfordshire Museum, 1930.5477.80.</figcaption>
     </figure>
   </div>
-
   <h3 style="margin-top: var(--sp-xl)">Syria</h3>
   <div class="gallery solo">
     <figure class="painting">
-      <img src="assets/nhm-patriarch.jpg" width="539" height="685" loading="lazy" alt="Margaret Thomas, The Late Patriarch of Syria">
-      <figcaption>Margaret Thomas, <em>The Late Patriarch of Syria</em>, c. 1895&ndash;97, oil. North Hertfordshire Museum, 1930.5511.</figcaption>
+      <img src="assets/nhm-patriarch-800.jpg" data-full="assets/nhm-patriarch.jpg" width="629" height="800" loading="lazy" alt="Margaret Thomas, The Late Patriarch of Syria">
+      <figcaption>Margaret Thomas, <em>The Late Patriarch of Syria</em>, c. 1895–97, oil. North Hertfordshire Museum, 1930.5511.</figcaption>
     </figure>
   </div>
-
   <h3 style="margin-top: var(--sp-xl)">Baalbek</h3>
   <div class="gallery">
     <figure class="painting">
-      <img src="assets/nhm-baalbek-temple-of-the-sun.jpg" width="1536" height="2048" loading="lazy" alt="Henrietta Pilkington, Baalbek, Temple of the Sun">
-      <figcaption>Henrietta Pilkington, <em>Baalbek, Temple of the Sun</em>, 1895, watercolour. North Hertfordshire Museum, 1930.5477.64.</figcaption>
+      <img src="assets/nhm-baalbek-temple-of-the-sun-800.jpg" data-full="assets/nhm-baalbek-temple-of-the-sun.jpg" width="581" height="800" loading="lazy" alt="Henrietta Pilkington, Baalbek, Temple of the Sun">
+      <figcaption>Henrietta Pilkington, <em>Baalbek, Temple of the Sun</em>, watercolour. North Hertfordshire Museum, 1930.5477.64.</figcaption>
     </figure>
     <figure class="painting">
-      <img src="assets/nhm-baalbek-arab-temple.jpg" width="2048" height="1536" loading="lazy" alt="Henrietta Pilkington, Arab Temple, Baalbeck, 1895">
+      <img src="assets/nhm-baalbek-arab-temple-800.jpg" data-full="assets/nhm-baalbek-arab-temple.jpg" width="800" height="582" loading="lazy" alt="Henrietta Pilkington, Arab Temple, Baalbeck">
       <figcaption>Henrietta Pilkington, <em>Arab Temple, Baalbeck</em>, 1895, watercolour. North Hertfordshire Museum, 1930.5477.54.</figcaption>
     </figure>
+    <figure class="painting">
+      <img src="assets/nhm-baalbek-jupiter-800.jpg" data-full="assets/nhm-baalbek-jupiter.jpg" width="614" height="800" loading="lazy" alt="Margaret Thomas, The Small Temple, Baalbek">
+      <figcaption>Margaret Thomas, <em>The Small Temple, Baalbek</em>, 1908, colour plate. From John Kelman, <em>From Damascus to Palmyra</em> (London: A. &amp; C. Black, 1908).</figcaption>
+    </figure>
   </div>
-
+  <h3 style="margin-top: var(--sp-xl)">Egypt</h3>
+  <div class="gallery">
+    <figure class="painting">
+      <img src="assets/nhm-karnak-800.jpg" data-full="assets/nhm-karnak.jpg" width="572" height="800" loading="lazy" alt="Henrietta Pilkington, Karnak">
+      <figcaption>Henrietta Pilkington, <em>Karnak</em>, 1896, dated January on the sheet, watercolour. North Hertfordshire Museum, 1927.4282.</figcaption>
+    </figure>
+    <figure class="painting">
+      <img src="assets/nhm-pyramids-800.jpg" data-full="assets/nhm-pyramids.jpg" width="800" height="548" loading="lazy" alt="Henrietta Pilkington, The Pyramids and the Sphinx">
+      <figcaption>Henrietta Pilkington, <em>The Pyramids and the Sphinx</em>, 1895, watercolour. North Hertfordshire Museum, 1927.4285.</figcaption>
+    </figure>
+  </div>
+  <p class="measure" style="margin-top: var(--sp-lg)">The four Egyptian and Jerusalem sheets of 1927 carry a pencil note on the reverse: <em>Presented in memory of the artist H M Pilkington by M Thomas</em>. Thomas gave them to Letchworth Museum two months after Pilkington&rsquo;s death, the first of three acts by which she put her friend&rsquo;s work into public hands.</p>
+  <div class="gallery solo">
+    <figure class="painting">
+      <img src="assets/nhm-damascus-gate-reverse-800.jpg" data-full="assets/nhm-damascus-gate-reverse.jpg" width="603" height="800" loading="lazy" alt="Henrietta Pilkington, Damascus Gate, Jerusalem – the reverse">
+      <figcaption>Henrietta Pilkington, <em>Damascus Gate, Jerusalem – the reverse</em>, photograph. North Hertfordshire Museum, 1927.4284.</figcaption>
+    </figure>
+  </div>
   <h3 style="margin-top: var(--sp-xl)">Home, at Norton</h3>
   <div class="gallery">
     <figure class="painting">
-      <img src="assets/nhm-old-cottage.jpg" width="800" height="526" loading="lazy" alt="Margaret Thomas, Old Cottage">
-      <figcaption>Margaret Thomas, <em>Old Cottage</em>, undated, oil. North Hertfordshire Museum, 1930.5517.</figcaption>
+      <img src="assets/nhm-cottage-garden-800.jpg" data-full="assets/nhm-cottage-garden.jpg" width="593" height="800" loading="lazy" alt="Margaret Thomas, Cottage Garden">
+      <figcaption>Margaret Thomas, <em>Cottage Garden</em>, oil. North Hertfordshire Museum, 1930.5524.</figcaption>
     </figure>
     <figure class="painting">
-      <img src="assets/nhm-norton-churchyard.jpg" width="2000" height="1500" loading="lazy" alt="Norton churchyard">
-      <figcaption>Norton churchyard. Photograph by Ros Allwood.</figcaption>
+      <img src="assets/nhm-old-cottage-800.jpg" data-full="assets/nhm-old-cottage.jpg" width="800" height="526" loading="lazy" alt="Margaret Thomas, Old Cottage">
+      <figcaption>Margaret Thomas, <em>Old Cottage</em>, oil. North Hertfordshire Museum, 1930.5517.</figcaption>
     </figure>
     <figure class="painting">
-      <img src="assets/nhm-shared-grave.jpg" width="879" height="1600" loading="lazy" alt="Shared grave of Henrietta M. Pilkington and Margaret Thomas">
-      <figcaption>Shared grave of Henrietta M. Pilkington and Margaret Thomas. Photograph by Ros Allwood.</figcaption>
+      <img src="assets/nhm-norton-churchyard-800.jpg" data-full="assets/nhm-norton-churchyard.jpg" width="800" height="600" loading="lazy" alt="Norton churchyard">
+      <figcaption><em>Norton churchyard</em>. Photograph: Ros Allwood, 2026.</figcaption>
+    </figure>
+    <figure class="painting">
+      <img src="assets/nhm-shared-grave-800.jpg" data-full="assets/nhm-shared-grave.jpg" width="440" height="800" loading="lazy" alt="The shared memorial of Henrietta M. Pilkington and Margaret Thomas, Norton churchyard">
+      <figcaption><em>The shared memorial of Henrietta M. Pilkington and Margaret Thomas, Norton churchyard</em>. Photograph: Ros Allwood, 2026.</figcaption>
     </figure>
   </div>
-
-  <div class="actions" style="margin-top: var(--sp-xl)">
-    <a class="btn btn-secondary" href="https://northhertsmuseum.org/north-hertfordshire-museum/collections/" target="_blank" rel="noopener">See newly digitised paintings</a>
-  </div>
-
+  <p class="measure" style="margin-top: var(--sp-xl)">The museum&rsquo;s full catalogue is on eHive: every object, with the reference photographs that preceded this new photography.</p>
+  <div class="actions"><a class="btn btn-secondary" href="https://ehive.com/objects?accountId=4308&amp;query=%22Margaret+Thomas%22&amp;facet=account_name_facet%3ANHerts" target="_blank" rel="noopener">Margaret Thomas on eHive</a> <a class="btn btn-secondary" href="https://ehive.com/objects?accountId=4308&amp;query=Pilkington&amp;facet=account_name_facet%3ANHerts" target="_blank" rel="noopener">Henrietta Pilkington on eHive</a></div>
 </section>
 
 <section id="looking">
@@ -291,7 +372,7 @@
       <cite>Margaret Thomas, <em>Two Years in Palestine and Syria</em> (1900)</cite>
     </blockquote>
     <p>And yet the same book reaches, in other moods, for &ldquo;the Oriental pageant&rdquo;, recoils from the prospect of a modernising, &ldquo;Frenchified Arab town&rdquo;, and repeats the racial commonplaces of its period without a blush. These are not two separable Thomases, one to admire and one to excuse: they are a single Victorian eye, humane and prejudiced in the same glance. That unresolved tension &ndash; not heroism, not villainy &ndash; is what makes her record genuinely valuable evidence in the Orientalism debate.</p>
-    <p>Pilkington&rsquo;s contribution is quieter and, in its way, rarer: more than eighty watercolours made rapidly on the spot across some twenty-five years, never published, never exhibited, never composed for a public that expected the East as spectacle. A visual diary kept by a woman who sought no audience for it &ndash; and so a record with very little reason to perform.</p>
+    <p>Pilkington&rsquo;s contribution is quieter and, in its way, rarer: eighty-four watercolours made rapidly on the spot across more than twenty-five years, never published, never exhibited, never composed for a public that expected the East as spectacle. A visual diary kept by a woman who sought no audience for it &ndash; and so a record with very little reason to perform.</p>
     <p>Baalbek is where the threads cross: Edwards&rsquo;s dated sheets of 1874, Pilkington&rsquo;s watercolours of the temples, Thomas&rsquo;s plates for a 1908 book on Damascus and Palmyra. One ruin, three witnesses, a generation apart. <a href="artists.html">Meet the two artists</a> or <a href="#journey">follow the road that took them there</a>.</p>
     <figure class="painting">
       <img src="assets/edwards-baalbek-800.jpg" data-full="assets/edwards-baalbek.jpg" width="800" height="487" loading="lazy" alt="Amelia B. Edwards, Ruins of Baalbek, Syria, watercolour, May 1874 &ndash; the temple columns at the right, a valley sweeping toward the snow-streaked Anti-Lebanon">
@@ -308,18 +389,6 @@
       <a class="btn btn-secondary" href="project.html">Aims and objectives</a>
     </div>
 
-    <h3 style="margin-top: var(--sp-xl)">Behind the scenes</h3>
-    <p>Two of Margaret Thomas&rsquo;s medals, photographed against a scale as the museum catalogues its holdings.</p>
-    <div class="gallery" style="margin-top: var(--sp-lg)">
-      <figure class="painting">
-        <img src="assets/nhm-medal-1867.jpg" width="1547" height="1561" loading="lazy" alt="Medal awarded to Margaret Thomas, 1867">
-        <figcaption>Medal awarded to Margaret Thomas, 1867. North Hertfordshire Museum, 1930.5471.</figcaption>
-      </figure>
-      <figure class="painting">
-        <img src="assets/nhm-medal-ra.jpg" width="2048" height="1536" loading="lazy" alt="Royal Academy of Arts medal awarded to Margaret Thomas">
-        <figcaption>Royal Academy of Arts medal awarded to Margaret Thomas. North Hertfordshire Museum, 1930.5469.</figcaption>
-      </figure>
-    </div>
   </div>
 </section>
 
@@ -382,9 +451,10 @@
 <script>
   var map = L.map('map', { scrollWheelZoom: false, renderer: L.svg({ padding: 3 }) });
 
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-    subdomains: 'abcd',
+  // Esri's light grey canvas: keyless, stable, and takes the sepia treatment in styles.css.
+  // (CARTO's free basemaps began watermarking "API KEY REQUIRED" in 2026 - do not go back to them.)
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+    attribution: 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors',
     maxZoom: 14
   }).addTo(map);
 
@@ -392,28 +462,32 @@
   var stations = [
     { key: 'Croydon', name: 'Croydon', date: '1842', lat: 51.372, lng: -0.098 },
     { key: 'Melbourne', name: 'Melbourne', date: '1852', lat: -37.814, lng: 144.963,
-      img: 'assets/nhm-summers.jpg', caption: 'Margaret Thomas, Portrait of Charles Summers – her Melbourne teacher, a maquette of his Burke and Wills monument over his shoulder. NHM 1930.5509.' },
+      img: 'assets/nhm-summers-800.jpg', caption: 'Margaret Thomas, Portrait of Charles Summers – her Melbourne teacher, a maquette of his Burke and Wills monument over his shoulder. NHM 1930.5509.' },
     { key: 'Rome', name: 'Rome', date: 'from 1868', lat: 41.893, lng: 12.483 },
     { key: 'London', name: 'London', date: '1871', lat: 51.489, lng: -0.135,
-      img: 'assets/nhm-miss-pilkington.jpg', caption: 'Margaret Thomas, Miss Pilkington, 1874 – painted the year six of her portraits hung at the Academy. NHM 1930.5510.' },
+      img: 'assets/nhm-miss-pilkington-800.jpg', caption: 'Margaret Thomas, Miss Pilkington, 1874 – painted the year six of her portraits hung at the Academy. NHM 1930.5510.' },
     { key: 'Brittany', name: 'Brittany', date: '1888', lat: 48.2, lng: -2.93 },
     { key: 'Spain', name: 'Madrid', date: 'by 1892', lat: 40.417, lng: -3.703 },
+    { key: 'Cordoba', name: 'Córdoba', date: 'by 1892', lat: 37.879, lng: -4.779,
+      img: 'assets/nhm-cordoba-800.jpg', caption: 'Henrietta Pilkington, Mosque, Cordoba, watercolour. NHM 1930.5477.15.' },
     { key: 'Tangier', name: 'Tangier', date: 'by 1892', lat: 35.767, lng: -5.8,
-      img: 'assets/nhm-tangier-kasbah.jpg', caption: 'Margaret Thomas, Tower in Kasbah, Tangier. From A Scamper Through Spain and Tangier, 1892.' },
+      img: 'assets/nhm-tangier-kasbah-800.jpg', caption: 'Henrietta Pilkington, Street in the Kasbah, Tangier, watercolour, inscribed ‘Dec 27th’. NHM 1930.5477.13.' },
     { key: 'Athens', name: 'Athens', date: '1893', lat: 37.972, lng: 23.726 },
     { key: 'Sicily', name: 'Taormina', date: '1893-96', lat: 37.852, lng: 15.287 },
     { key: 'Jaffa', name: 'Jaffa', date: '1895', lat: 32.05, lng: 34.75,
-      img: 'assets/nhm-jaffa.jpg', caption: 'Margaret Thomas, Jaffa. NHM 1930.5520.' },
+      img: 'assets/nhm-jaffa-800.jpg', caption: 'Margaret Thomas, Jaffa, about 1897, oil. NHM 1930.5520.' },
     { key: 'Jerusalem', name: 'Jerusalem', date: '1895', lat: 31.777, lng: 35.23,
-      img: 'assets/nhm-inside-damascus-gate.jpg', caption: 'Margaret Thomas, Inside Damascus Gate. NHM 1930.5516.' },
-    { key: 'Hebron', name: 'Hebron', date: '1895', lat: 31.53, lng: 35.095 },
+      img: 'assets/nhm-inside-damascus-gate-800.jpg', caption: 'Margaret Thomas, Inside Damascus Gate, c. 1895–98, oil on canvas. NHM 1930.5516.' },
+    { key: 'Hebron', name: 'Hebron', date: '1895', lat: 31.53, lng: 35.095,
+      img: 'assets/nhm-hebron-800.jpg', caption: 'Henrietta Pilkington, Hebron, 1895, watercolour. NHM 1930.5477.67.' },
     { key: 'Tiberias', name: 'Tiberias', date: '1895', lat: 32.795, lng: 35.53,
-      img: 'assets/nhm-tiberias-daylight-800.jpg', caption: 'Henrietta Pilkington, Tiberias 1895, Daylight. NHM 1930.5477.75.' },
+      img: 'assets/nhm-tiberias-daylight-800.jpg', caption: 'Henrietta Pilkington, Tiberias, Daylight, 1895, watercolour. NHM 1930.5477.75.' },
     { key: 'Baalbek', name: 'Baalbek', date: '1895', lat: 34.007, lng: 36.204,
-      img: 'assets/nhm-baalbek-jupiter.jpg', caption: 'Margaret Thomas, The Temple of Jupiter, Baalbek. Colour plate from John Kelman, From Damascus to Palmyra, 1908.' },
-    { key: 'Karnak', name: 'Karnak', date: 'January 1896', lat: 25.719, lng: 32.657 },
+      img: 'assets/nhm-baalbek-temple-of-the-sun-800.jpg', caption: 'Henrietta Pilkington, Baalbek, Temple of the Sun, watercolour. NHM 1930.5477.64.' },
+    { key: 'Karnak', name: 'Karnak', date: 'January 1896', lat: 25.719, lng: 32.657,
+      img: 'assets/nhm-karnak-800.jpg', caption: 'Henrietta Pilkington, Karnak, 1896, watercolour. NHM 1927.4282.' },
     { key: 'Norton', name: 'Norton, Letchworth', date: '', lat: 51.983, lng: -0.208,
-      img: 'assets/nhm-old-cottage.jpg', caption: 'Margaret Thomas, Old Cottage. NHM 1930.5517.' }
+      img: 'assets/nhm-cottage-garden-800.jpg', caption: 'Margaret Thomas, Cottage Garden, oil – thought to show Countryside, the cottage in Croft Lane. NHM 1930.5524.' }
   ];
 
   // Curved voyage arcs: a quadratic bezier between each pair of stations,
@@ -474,7 +548,9 @@
     card.classList.add('active');
     var max = strip.scrollWidth - strip.clientWidth;
     var target = card.offsetLeft - (strip.clientWidth - card.offsetWidth) / 2;
+    syncing = true;
     strip.scrollTo({ left: Math.max(0, Math.min(max, target)), behavior: 'smooth' });
+    setTimeout(function () { syncing = false; }, 1200);
   }
 
   // Tooltips open upward by default; near the top edge of the map that clips
@@ -483,7 +559,7 @@
   // loaded and the tip's true height is known.
   function placeTip(m) {
     var tt = m.getTooltip();
-    if (!tt || !tt._container) return;
+    if (!tt || !tt._container || m === flownTo) return;
     var mapH = map.getSize().y;
     var y = map.latLngToContainerPoint(m.getLatLng()).y;
     var h = tt._container.offsetHeight;
@@ -502,9 +578,10 @@
   // placeTip only chooses a side; the tallest tips (Melbourne's Summers caption
   // is the longest of all) can still spill an edge, hiding the accession line.
   // Pan the map by the exact overflow so the whole tip sits inside the frame.
+  var flownTo = null;   // a marker the map has just been flown to sits where its card already fits: no nudge
   function nudgeIntoView(m) {
     var tt = m.getTooltip();
-    if (!tt || !tt._container) return;
+    if (!tt || !tt._container || m === flownTo) return;
     var mapRect = map.getContainer().getBoundingClientRect();
     var tipRect = tt._container.getBoundingClientRect();
     var margin = 12, dx = 0, dy = 0;
@@ -515,9 +592,13 @@
     if (dx || dy) map.panBy([dx, dy], { animate: true, duration: 0.4 });
   }
 
+  function closeOtherTips(except) {
+    Object.keys(markers).forEach(function (k) { if (markers[k] !== except) markers[k].closeTooltip(); });
+  }
   Object.keys(markers).forEach(function (key) {
     var m = markers[key];
     m.on('tooltipopen', function () {
+      closeOtherTips(m);
       placeTip(m);
       var img = m.getTooltip()._container.querySelector('img');
       if (img && !img.complete) {
@@ -571,20 +652,34 @@
     markView('view-world');
   });
 
+  // Fly to a station with the marker in the upper third of the frame, so its
+  // illustrated card opens downward with room to spare (Melbourne's was being
+  // cut off at the foot of the map when the marker sat dead centre).
+  var flyTimer = null;
+  function flyToStation(key, duration) {
+    var m = markers[key];
+    if (!m) return;
+    var z = 7, size = map.getSize();
+    var target = map.unproject(map.project(m.getLatLng(), z).add([0, size.y * 0.22]), z);
+    closeOtherTips(null);
+    flownTo = m;
+    map.flyTo(target, z, { duration: duration, easeLinearity: 0.1 });
+    clearTimeout(flyTimer);
+    flyTimer = setTimeout(function () { m.getTooltip().options.direction = 'bottom'; m.openTooltip(); setTimeout(function(){ flownTo = null; }, 1500); }, duration * 1000 + 100);
+  }
+  var syncing = false;   // true while the strip is being scrolled by the map, not the visitor
   // Click a timeline station (or focus it and press Enter/Space): the map
   // flies to the place and shows its tooltip.
   document.querySelectorAll('.station-h').forEach(function (el) {
     el.setAttribute('tabindex', '0');
     el.setAttribute('role', 'button');
     function go() {
-      var m = markers[el.dataset.place];
-      if (!m) return;
+      if (!markers[el.dataset.place]) return;
       document.querySelectorAll('.station-h.active').forEach(function (c) { c.classList.remove('active'); });
       el.classList.add('active');
       markView(null);
       document.getElementById('map').scrollIntoView({ behavior: 'smooth', block: 'center' });
-      map.flyTo(m.getLatLng(), 7, { duration: 2.8, easeLinearity: 0.1 });
-      setTimeout(function () { m.openTooltip(); }, 2900);
+      flyToStation(el.dataset.place, 2.8);
     }
     el.addEventListener('click', go);
     el.addEventListener('keydown', function (e) {
@@ -592,6 +687,22 @@
     });
   });
 
+  // Carousel: gentle crossfade, paused on hover, static under reduced motion
+  (function () {
+    var slides = document.querySelectorAll('#carousel .slide');
+    if (slides.length > 1 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var i = 0, paused = false;
+      var box = document.getElementById('carousel');
+      box.addEventListener('mouseenter', function () { paused = true; });
+      box.addEventListener('mouseleave', function () { paused = false; });
+      setInterval(function () {
+        if (paused) return;
+        slides[i].classList.remove('active');
+        i = (i + 1) % slides.length;
+        slides[i].classList.add('active');
+      }, 6000);
+    }
+  })();
   // Timeline stations slide in as they enter view
   var obs = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
@@ -629,6 +740,29 @@
     }
     strip.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
+
+    // Scrolling the strip moves the map too: once the scroll settles, the
+    // card at the strip's leading edge becomes the current station and the
+    // map flies there (William, 13 Sept 2026). Ignored while the map itself
+    // is scrolling the strip, so the two never chase each other.
+    var settle = null, lastKey = null;
+    strip.addEventListener('scroll', function () {
+      if (syncing) return;
+      clearTimeout(settle);
+      settle = setTimeout(function () {
+        var best = null, bestD = Infinity;
+        cards.forEach(function (c) {
+          var d = Math.abs(c.offsetLeft - strip.scrollLeft);
+          if (d < bestD) { bestD = d; best = c; }
+        });
+        if (!best || best.dataset.place === lastKey && best.classList.contains('active')) return;
+        lastKey = best.dataset.place;
+        cards.forEach(function (c) { c.classList.remove('active'); });
+        best.classList.add('active');
+        markView(null);
+        flyToStation(best.dataset.place, 1.6);
+      }, 350);
+    }, { passive: true });
 
     // The journey starts at Croydon: force the strip to its left edge after
     // layout, and only enable scroll-snap once the visitor first interacts,
