@@ -784,3 +784,13 @@ footer p + p { margin-top: var(--sp-sm); }
   padding: var(--sp-xs) var(--sp-md) var(--sp-xs) 0;
 }
 @media (prefers-reduced-motion: reduce) { .carousel .slide { transition: none; } }
+
+/* Booklet reader (read.html), 26 Nov 2026 — page-flip over page images of the web edition */
+.reader-hero { padding-bottom: var(--sp-lg); }
+.reader-stage { max-width: 1400px; margin: 0 auto; }
+#book { margin: 0 auto; }
+.pf-page { background: #fff; }
+.pf-page img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.reader-controls { display: flex; align-items: center; justify-content: center; gap: var(--sp-md); margin-top: var(--sp-lg); }
+.reader-count { font-family: 'Cabin', sans-serif; font-weight: 700; font-size: 0.8rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); min-width: 11rem; text-align: center; }
+.reader-note { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: var(--sp-md); }

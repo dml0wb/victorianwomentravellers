@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read the Booklet – Rediscovering Victorian Women Travellers</title>
+<meta name="description" content="Read Two Seasoned Travellers online: the booklet on Margaret Thomas and Henrietta Pilkington, page by page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Cabin:wght@500;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<meta property="og:title" content="Read the Booklet – Rediscovering Victorian Women Travellers">
+<meta property="og:description" content="Two Seasoned Travellers: Margaret Thomas, Henrietta Pilkington and the Victorian journey to Palestine and Syria.">
+<meta property="og:image" content="https://twovictoriantravellers.co.uk/assets/booklet/page-01.jpg">
+<meta property="og:url" content="https://twovictoriantravellers.co.uk/read.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css?v=6ce55e763f">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav class="site">
+  <div class="wrap">
+    <a class="nav-brand" href="index.html">Victorian Women Travellers</a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="artists.html">The Artists</a>
+    <a href="index.html#journey">The Journey</a>
+    <a href="index.html#paintings">The Paintings</a>
+    <a href="project.html">The Project</a>
+    <a href="index.html#booklet" class="active">The Booklet</a>
+    <a href="index.html#team">Team</a>
+    <a href="visit.html">Visit</a>
+    <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap" id="main">
+
+<header class="hero reader-hero">
+  <p class="kicker">The Booklet</p>
+  <h1>Two Seasoned Travellers</h1>
+  <p class="subtitle">Margaret Thomas, Henrietta Pilkington and the Victorian journey to Palestine and Syria</p>
+</header>
+
+<section class="reader" aria-label="Booklet reader">
+  <div class="reader-stage">
+    <div id="book"></div>
+  </div>
+  <div class="reader-controls">
+    <button class="btn btn-secondary btn-sm" id="prev" type="button" aria-label="Previous page">&larr; Back</button>
+    <span class="reader-count" id="count" aria-live="polite">Front cover</span>
+    <button class="btn btn-secondary btn-sm" id="next" type="button" aria-label="Next page">Turn &rarr;</button>
+  </div>
+  <p class="reader-note">Click or drag a corner to turn the page, or use the arrow keys. Prefer to read offline? <a href="assets/two-seasoned-travellers.pdf" target="_blank" rel="noopener">Open the PDF (25&nbsp;MB)</a>.</p>
+</section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-logos">
+      <a href="https://www.herts.ac.uk/" target="_blank" rel="noopener" aria-label="University of Hertfordshire (opens in a new tab)">
+        <img src="assets/University_of_Hertfordshire_Logo_2019.svg" alt="University of Hertfordshire">
+      </a>
+      <a href="https://northhertsmuseum.org/" target="_blank" rel="noopener" aria-label="North Hertfordshire Museum (opens in a new tab)">
+        <img src="assets/north-herts-museum-logo.svg" alt="North Hertfordshire Museum">
+      </a>
+    </div>
+    <p>Rediscovering Victorian Women Travellers is a collaboration between the University of Hertfordshire and <a href="https://northhertsmuseum.org/">North Hertfordshire Museum</a>, supported by an AHRC Impact Acceleration Account Co‑Production Heritage Award.</p>
+    <p>Paintings reproduced courtesy of <a href="https://northhertsmuseum.org/">North Hertfordshire Museum</a>.</p>
+  </div>
+</footer>
+
+<script src="nav.js"></script>
+<script src="assets/js/page-flip.browser.js"></script>
+<script>
+(function () {
+  // Web pages 1-66 of the web edition: front cover, booklet pp. 1-64, back cover.
+  // Blank inside covers are added so that p. 1 opens on the right, as in print.
+  var IMG = 66, book = document.getElementById('book');
+  var seq = ['img:1', 'blank'];
+  for (var i = 2; i <= 65; i++) seq.push('img:' + i);
+  seq.push('blank', 'img:66');
+  var pages = seq.map(function (s, k) {
+    var d = document.createElement('div');
+    d.className = 'pf-page' + (s === 'blank' ? ' pf-blank' : '');
+    if (k === 0 || k === seq.length - 1) d.setAttribute('data-density', 'hard');
+    if (s !== 'blank') {
+      var n = +s.split(':')[1], img = document.createElement('img');
+      img.setAttribute('data-src', 'assets/booklet/page-' + (n < 10 ? '0' : '') + n + '.jpg');
+      img.alt = n === 1 ? 'Front cover' : n === IMG ? 'Back cover' : 'Page ' + (n - 1);
+      img.width = 1108; img.height = 1571;
+      d.appendChild(img);
+    }
+    book.appendChild(d);
+    return d;
+  });
+  function load(from, to) {
+    for (var k = Math.max(0, from); k <= Math.min(pages.length - 1, to); k++) {
+      var img = pages[k].querySelector('img[data-src]');
+      if (img) { img.src = img.getAttribute('data-src'); img.removeAttribute('data-src'); }
+    }
+  }
+  load(0, 5);
+  var pf = new St.PageFlip(book, {
+    width: 550, height: 780, size: 'stretch',
+    minWidth: 260, maxWidth: 700, minHeight: 369, maxHeight: 993,
+    showCover: true, usePortrait: true, mobileScrollSupport: true,
+    maxShadowOpacity: 0.25, flippingTime: 700, drawShadow: true
+  });
+  pf.loadFromHTML(pages);
+  var count = document.getElementById('count');
+  function label(k) {
+    var s = seq[k];
+    if (k === 0) return 'Front cover';
+    if (k === seq.length - 1) return 'Back cover';
+    if (s === 'blank') return k === 1 ? 'Inside front cover' : 'Inside back cover';
+    return 'Page ' + (+s.split(':')[1] - 1);
+  }
+  function update() {
+    var k = pf.getCurrentPageIndex();
+    load(k - 2, k + 6);
+    var txt = label(k);
+    if (pf.getOrientation() === 'landscape' && k > 0 && k < seq.length - 1) {
+      var a = label(k), b = label(k + 1);
+      txt = /^Page/.test(a) && /^Page/.test(b) ? 'Pages ' + a.slice(5) + '–' + b.slice(5)
+          : (/^Page/.test(a) ? a : b);
+    }
+    count.textContent = txt;
+  }
+  pf.on('flip', update);
+  pf.on('changeOrientation', update);
+  pf.on('init', update);
+  document.getElementById('prev').addEventListener('click', function () { pf.flipPrev(); });
+  document.getElementById('next').addEventListener('click', function () { pf.flipNext(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.target.closest && e.target.closest('input, textarea')) return;
+    if (e.key === 'ArrowRight') pf.flipNext();
+    if (e.key === 'ArrowLeft') pf.flipPrev();
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "0bc3b5355d8a436da0bb143b500c0343"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
