@@ -181,7 +181,8 @@ figure.painting img:focus-visible,
    2026-07-07), quieter than the footer's own lines. */
 .footer-credit { font-size: 0.72rem; opacity: 0.85; }
 .intro { border-top: none; padding: var(--sp-lg) 0 var(--sp-xl); }
-.intro .actions { margin-top: var(--sp-lg); display: flex; gap: var(--sp-md); flex-wrap: wrap; }
+.actions { display: flex; gap: var(--sp-md); flex-wrap: wrap; }
+.intro .actions { margin-top: var(--sp-lg); }
 
 /* Hero */
 header.hero { padding: var(--sp-xl) 0; }
